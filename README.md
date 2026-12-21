@@ -1,5 +1,7 @@
 # Prowlo — Reddit, Hacker News & more for your AI agent
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-prowlo-com-prowlo-mcp-7c5bf866/badge.svg)](https://www.tensorblock.co/mcp/servers/github-prowlo-com-prowlo-mcp-7c5bf866)
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-com.prowlo%2Freddit--x-ff7400)](https://registry.modelcontextprotocol.io/v0/servers?search=com.prowlo/reddit-x)
 
